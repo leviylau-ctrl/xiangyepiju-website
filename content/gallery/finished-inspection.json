@@ -1,0 +1,10 @@
+{
+  "slug": "finished-inspection",
+  "title": "In-Line & Final Inspection",
+  "title_zh": "制程与成品检验",
+  "caption": "100% material inspection on arrival plus mid-production and pre-shipment QC checks.",
+  "caption_zh": "物料进仓 100% 质检，车间中查与成品尾查全程把控。",
+  "category": "quality",
+  "image": "assets/img/inspection.webp",
+  "sort_order": 4
+}

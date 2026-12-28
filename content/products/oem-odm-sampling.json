@@ -1,0 +1,11 @@
+{
+  "slug": "oem-odm-sampling",
+  "title": "OEM / ODM & Pattern Development",
+  "title_zh": "OEM / ODM 与版房打样",
+  "description": "In-house pattern makers and sampling workshop turn sketches or reference samples into PP samples, with 30–60 day bulk lead time after approval.",
+  "description_zh": "独立版房与打样车间，按设计图或参考样开发 PP 板，批核后 30–60 天完成大货交付。",
+  "icon": "globe",
+  "image": "assets/img/about-workshop.webp",
+  "inquiry_topic": "OEM / ODM Development",
+  "sort_order": 19
+}
