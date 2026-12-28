@@ -250,8 +250,7 @@ function main() {
     : '');
   html = replaceBlock(html, 'CMS_I18N', `<script id="cms-i18n" type="application/json">${jsonScript({ en: enI18n, zh: zhI18n })}</script>`);
 
-  // Write dist
-  fs.rmSync(DIST, { recursive: true, force: true });
+  // Write dist (overwrite in place; CI starts from a clean checkout)
   fs.mkdirSync(DIST, { recursive: true });
   fs.writeFileSync(path.join(DIST, 'index.html'), html, 'utf8');
   copyDir(path.join(ROOT, 'assets'), path.join(DIST, 'assets'));
