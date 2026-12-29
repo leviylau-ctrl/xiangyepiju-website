@@ -11,8 +11,8 @@ backend:
 
 media_folder: "assets/uploads"
 public_folder: "/assets/uploads"
-site_url: "https://xiangyeleather.com"
-display_url: "https://xiangyeleather.com"
+site_url: "https://www.xiangyeleather.com"
+display_url: "https://www.xiangyeleather.com"
 
 collections:
   - name: "site"
