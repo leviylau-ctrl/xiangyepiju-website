@@ -15,8 +15,13 @@
   "stat2_label": "Bags & Wallets / Year",
   "stat3_num": "7",
   "stat3_label": "Production Lines",
-  "trust_label": "AUDITS & COMPLIANCE",
-  "certifications": ["SMETA 4-Pillar (Sedex)", "Higg FEM 2025", "BSCI", "IAF QMS", "EU Material Standards"],
+  "certifications": [
+    "SMETA 4-Pillar (Sedex)",
+    "Higg FEM 2025",
+    "BSCI",
+    "IAF QMS",
+    "EU Material Standards"
+  ],
   "about_eyebrow": "WHO WE ARE",
   "about_title": "A direct leather goods factory, from pattern making to final shipment.",
   "about_p1": "Founded in 2006, Dongguan Xiangye Leather Co.,Ltd is an export-oriented manufacturer specializing in mid-to-high-end leather goods. We operate two facilities — 4,000 m² in Dongguan with around 200 staff and 6,000 m² in Guangxi with around 300 staff — supported by 7 modern production lines and a dedicated pattern and sampling room.",
@@ -32,12 +37,10 @@
     "/assets/img/about-tail-area.webp",
     "/assets/img/about-sample-room.webp"
   ],
-  "video_label": "Inside our workshop & sampling room",
-  "youtube_id": "",
   "videos": [
     {
-      "title": "Inside Xiangye Factory · 60s",
-      "title_zh": "走进祥业工厂 · 60 秒",
+      "title": "Inside Xiangye Factory ",
+      "title_zh": "走进祥业工厂 ",
       "desc": "7 production lines, an in-house pattern room and full in-line & final inspection in Dongguan.",
       "desc_zh": "7 条现代化生产线、独立版房打样与来料到成品全流程质检。",
       "poster": "/assets/img/video-factory.webp",
@@ -54,33 +57,36 @@
       "youtube_id": ""
     }
   ],
+  "youtube_id": "",
   "contact_email": "leviylau@gmail.com",
   "contact_phone": "+86 133 1645 0368 / +852 9569 9896",
   "contact_phone_href": "+8613316450368",
   "whatsapp_number": "85295699896",
   "address": "No. 19-1, Haomai Road, Daojiao Town, Dongguan, Guangdong, China",
   "business_hours": "Mon–Fri 08:00–12:00 & 13:30–17:30 (GMT+8)",
+  "youtube_url": "https://www.youtube.com/@leviylau1139",
   "facebook_url": "https://www.facebook.com/xyleather",
   "messenger_url": "https://m.me/xyleather",
-  "youtube_url": "https://www.youtube.com/@leviylau1139",
   "instagram_url": "",
   "linkedin_url": "",
   "footer_desc": "An export-focused leather goods manufacturer in Dongguan, China, crafting handbags, wallets and business bags for global brands since 2006.",
   "ga4_id": "",
   "zh_overrides": {
-    "company_name": "东莞市祥业皮具有限公司",
-    "hero_title": "为全球品牌精心打造皮具产品。",
-    "hero_desc": "从头层牛皮，PU，PVC，印花，刺绣，UV印刷手袋，银包到商务公文包与编织旅行包，卡通包，我们集独立版房、7 条现代化生产线与严格质检体系于一体，为中高端品牌与跨境电商客户提供稳定可靠的 OEM/ODM 定制生产。",
+    "about_badge_txt": "两大生产基地",
     "about_title": "从版房打样到成品出货，您的直连皮具工厂。",
-    "about_p1": "东莞市祥业皮具有限公司成立于 2006 年，专注中高端外贸皮具研发与生产。现拥有东莞工厂 4000 平方米（约 200 人）与广西工厂 6000 平方米（约 300 人）两大生产基地，配备 7 条现代化生产线及专业版房、打样车间与品控团队。",
-    "about_p2": "产品涵盖奢侈级真皮手袋、钱包、商务高端公文包等，材质包括头层牛皮、进口 PU、PVC、帆布、牛仔布与防水尼龙，符合欧美日韩市场环保质量标准。月产能达 7 万个手袋 + 3 万个钱包，PP 板批核后 30–60 天交货。",
-    "footer_desc": "扎根东莞的外贸皮具制造工厂，自 2006 年起为全球品牌提供手袋、银包与商务包定制生产。",
-    "address": "广东省东莞市道滘镇豪迈路19号之一",
+    "company_name": "东莞市祥业皮具有限公司",
     "business_hours": "周一至周五 上午 8:00–12:00，下午 13:30–17:30（GMT+8）",
     "stat1_label": "年皮具制造经验",
+    "hero_title": "为全球品牌精心打造皮具产品。",
+    "about_p1": "东莞市祥业皮具有限公司成立于 2006 年，专注中高端外贸皮具研发与生产。现拥有东莞工厂 4000 平方米（约 200 人）与广西工厂 6000 平方米（约 300 人）两大生产基地，配备 7 条现代化生产线及专业版房、打样车间与品控团队。",
     "stat2_label": "年产手袋与钱包",
     "stat3_label": "现代化生产线",
-    "about_badge_num": "10,000+ 平方米",
-    "about_badge_txt": "两大生产基地"
-  }
+    "about_p2": "产品涵盖奢侈级真皮手袋、钱包、商务高端公文包等，材质包括头层牛皮、进口 PU、PVC、帆布、牛仔布与防水尼龙，符合欧美日韩市场环保质量标准。月产能达 7 万个手袋 + 3 万个钱包，PP 板批核后 30–60 天交货。",
+    "address": "广东省东莞市道滘镇豪迈路19号之一",
+    "footer_desc": "扎根东莞的外贸皮具制造工厂，自 2006 年起为全球品牌提供手袋、银包与商务包定制生产。",
+    "hero_desc": "从头层牛皮，PU，PVC，印花，刺绣，UV印刷手袋，银包到商务公文包与编织旅行包，卡通包，我们集独立版房、7 条现代化生产线与严格质检体系于一体，为中高端品牌与跨境电商客户提供稳定可靠的 OEM/ODM 定制生产。",
+    "about_badge_num": "10,000+ 平方米"
+  },
+  "trust_label": "AUDITS & COMPLIANCE",
+  "video_label": "Inside our workshop & sampling room"
 }
