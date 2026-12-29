@@ -8,6 +8,7 @@ backend:
   repo: leviylau-ctrl/xiangyepiju-website
   branch: main
   auth_type: oauth
+  site_id: "663b85a6-6a37-426e-bd18-b72aa859323a"
 
 media_folder: "assets/uploads"
 public_folder: "/assets/uploads"
