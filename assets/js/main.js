@@ -55,7 +55,7 @@
     cEyebrow: '联系我们', cTitle: '告诉我们您的项目需求',
     cSub: '提交询盘，或通过邮件、电话、WhatsApp、Messenger 直接联系团队。',
     ci1: '电子邮箱', ci2: '电话', ci4: '办公与工厂地址', ci4v: '广东省东莞市道滘镇豪迈路19号之一',
-    ci5: '营业执照注册号', ci5v: '914419007894046425', ci6: '关注我们',
+    ci6: '关注我们',
     ciHours: '工作时间', ciHoursV: '周一至周五 上午 8:00–12:00，下午 13:30–17:30（GMT+8）',
     lfName: '您的姓名 *', phName: '例如 John Smith', lfEmail: '商务邮箱 *', phEmail: 'john@company.com',
     lfCompany: '公司名称', phCompany: '请填写公司名称', lfCountry: '国家 / 地区', phCountry: '例如 Germany',
@@ -65,7 +65,7 @@
     sendBtn: '发送询盘',
     footDesc: '扎根东莞的外贸皮具制造工厂，自 2006 年起为全球品牌提供手袋、银包与商务包定制生产。',
     footCol1: '公司', footMarkets: '全球市场', footCol2: '产品与方案', footCol3: '服务支持',
-    footGallery: '企业图库', footFaq: '常见问题', footEmail: '邮件联系', cmsEntry: '内容后台',
+    footGallery: '企业图库', footFaq: '常见问题', footEmail: '邮件联系',
     footRights: '保留所有权利。', footPrivacy: '隐私政策', footTerms: '使用条款',
     chatTitle: '在线客服', chatHello: '您好，欢迎来到东莞市祥业皮具有限公司！需要报价或有任何问题？留言给我们，团队会尽快回复。',
     chatOpt1: '提交询盘 →', chatOpt2: 'WhatsApp 沟通 →', chatOptMsg: 'Messenger 在线沟通 →', chatOpt3: '直接发邮件 →',
@@ -83,17 +83,28 @@
     if (node) cmsI18n = JSON.parse(node.textContent || '{}');
   } catch (e) { /* ignore invalid json */ }
 
+  /* ---------- Snapshot the original English copy rendered in HTML ----------
+     Switching back to EN must restore these template defaults, not only the
+     CMS-generated entries in #cms-i18n. Otherwise static sections stay Chinese. */
+  const enText = {}, enPlaceholder = {};
+  $$('[data-i18n]').forEach(el => { enText[el.getAttribute('data-i18n')] = el.textContent; });
+  $$('[data-i18n-placeholder]').forEach(el => {
+    enPlaceholder[el.getAttribute('data-i18n-placeholder')] = el.getAttribute('placeholder');
+  });
+
   /* ---------- Language switch ---------- */
   function applyLang(lang) {
-    const dict = Object.assign({}, lang === 'zh' ? zh : {}, cmsI18n[lang] || {});
-    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    const isZh = lang === 'zh';
+    const dict = Object.assign({}, isZh ? zh : enText, cmsI18n[lang] || {});
+    const phDict = Object.assign({}, isZh ? zh : enPlaceholder, cmsI18n[lang] || {});
+    document.documentElement.lang = isZh ? 'zh-CN' : 'en';
     $$('[data-i18n]').forEach(el => {
       const key = el.getAttribute('data-i18n');
       if (Object.prototype.hasOwnProperty.call(dict, key)) el.textContent = dict[key];
     });
     $$('[data-i18n-placeholder]').forEach(el => {
       const key = el.getAttribute('data-i18n-placeholder');
-      if (Object.prototype.hasOwnProperty.call(dict, key)) el.setAttribute('placeholder', dict[key]);
+      if (Object.prototype.hasOwnProperty.call(phDict, key)) el.setAttribute('placeholder', phDict[key]);
     });
     $$('.lang-btn').forEach(btn => btn.classList.toggle('is-active', btn.dataset.lang === lang));
     try { localStorage.setItem('meridian-lang', lang); } catch (e) { /* ignore */ }
@@ -101,7 +112,7 @@
   $$('.lang-btn').forEach(btn => btn.addEventListener('click', () => applyLang(btn.dataset.lang)));
   let savedLang = 'en';
   try { savedLang = localStorage.getItem('meridian-lang') || 'en'; } catch (e) { /* ignore */ }
-  if (savedLang === 'zh') applyLang('zh');
+  applyLang(savedLang === 'zh' ? 'zh' : 'en');
 
   /* ---------- Mobile navigation ---------- */
   const toggle = $('#menuToggle');
