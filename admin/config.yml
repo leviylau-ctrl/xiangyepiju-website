@@ -17,86 +17,89 @@ display_url: "https://www.xiangyeleather.com"
 collections:
   - name: "site"
     label: "企业信息与联系方式"
-    label_singular: "企业信息"
-    file: "content/site.json"
-    format: "json"
-    editor:
-      frame: false
-    fields:
-      - { label: "公司名称 (Company Name)", name: "company_name", widget: "string" }
-      - { label: "品牌副标 (Brand Sub)", name: "brand_sub", widget: "string" }
-      - { label: "页面标题 SEO Title", name: "meta_title", widget: "string" }
-      - { label: "页面描述 SEO Description", name: "meta_description", widget: "text" }
-      - { label: "Canonical 网址", name: "canonical", widget: "string" }
-      - { label: "主视觉小标题", name: "hero_eyebrow", widget: "string" }
-      - { label: "主视觉标题", name: "hero_title", widget: "string" }
-      - { label: "主视觉描述", name: "hero_desc", widget: "text" }
-      - { label: "主按钮文字", name: "hero_cta1", widget: "string" }
-      - { label: "次按钮文字", name: "hero_cta2", widget: "string" }
-      - { label: "数据1 数值 / 名称", name: "stat1_num", widget: "string" }
-      - { label: "数据1 说明", name: "stat1_label", widget: "string" }
-      - { label: "数据2 数值", name: "stat2_num", widget: "string" }
-      - { label: "数据2 说明", name: "stat2_label", widget: "string" }
-      - { label: "数据3 数值", name: "stat3_num", widget: "string" }
-      - { label: "数据3 说明", name: "stat3_label", widget: "string" }
-      - { label: "认证标签", name: "certifications", widget: "list", field: { label: "认证", name: "cert", widget: "string" } }
-      - { label: "关于小标题", name: "about_eyebrow", widget: "string" }
-      - { label: "关于标题", name: "about_title", widget: "string" }
-      - { label: "关于段落1", name: "about_p1", widget: "text" }
-      - { label: "关于段落2", name: "about_p2", widget: "text" }
-      - { label: "关于要点", name: "about_points", widget: "list", field: { label: "要点", name: "point", widget: "string" } }
-      - { label: "工厂规模数值", name: "about_badge_num", widget: "string" }
-      - { label: "工厂规模说明", name: "about_badge_txt", widget: "string" }
-      - label: "关于区图片（按上下顺序添加，留空用默认插画）"
-        name: "about_images"
-        widget: "list"
-        required: false
-        field: { label: "图片", name: "image", widget: "image" }
-      - label: "视频展示位（上下排列：企业工厂 / 产品讲解）"
-        name: "videos"
-        widget: "list"
-        required: false
+    files:
+      - name: "site"
+        label: "企业信息"
+        label_singular: "企业信息"
+        file: "content/site.json"
+        format: "json"
+        editor:
+          frame: false
         fields:
-          - { label: "视频标题 (English)", name: "title", widget: "string" }
-          - { label: "视频标题 (中文)", name: "title_zh", widget: "string", required: false }
-          - { label: "视频说明 (English)", name: "desc", widget: "text", required: false }
-          - { label: "视频说明 (中文)", name: "desc_zh", widget: "text", required: false }
-          - { label: "封面图片（建议 16:9）", name: "poster", widget: "image", required: false }
-          - { label: "上传 MP4 视频（留空则用下方 YouTube ID）", name: "src", widget: "file", required: false }
-          - { label: "或 YouTube 视频 ID", name: "youtube_id", widget: "string", required: false, hint: "例如 aqz-KE-bpKQ；与 MP4 同时填写时优先播放 MP4" }
-      - { label: "旧版 YouTube 视频 ID（兼容，可留空）", name: "youtube_id", widget: "string", required: false }
-      - { label: "联系邮箱", name: "contact_email", widget: "string" }
-      - { label: "联系电话（展示）", name: "contact_phone", widget: "string" }
-      - { label: "联系电话（纯数字含区号）", name: "contact_phone_href", widget: "string" }
-      - { label: "WhatsApp 号码（纯数字含区号）", name: "whatsapp_number", widget: "string" }
-      - { label: "办公与工厂地址", name: "address", widget: "string" }
-      - { label: "工作时间", name: "business_hours", widget: "string" }
-      - { label: "YouTube 主页", name: "youtube_url", widget: "string", required: false }
-      - { label: "Facebook 主页", name: "facebook_url", widget: "string", required: false }
-      - { label: "Facebook Messenger 链接", name: "messenger_url", widget: "string", required: false }
-      - { label: "Instagram 主页", name: "instagram_url", widget: "string", required: false }
-      - { label: "LinkedIn 主页", name: "linkedin_url", widget: "string", required: false }
-      - { label: "页脚简介", name: "footer_desc", widget: "text" }
-      - { label: "Google Analytics 4 ID（留空不启用）", name: "ga4_id", widget: "string", required: false }
-      - label: "中文内容覆盖（可选，用于中文切换）"
-        name: "zh_overrides"
-        widget: "object"
-        collapsed: true
-        fields:
-          - { label: "公司名称中文", name: "company_name", widget: "string", required: false }
-          - { label: "主视觉标题中文", name: "hero_title", widget: "string", required: false }
-          - { label: "主视觉描述中文", name: "hero_desc", widget: "text", required: false }
-          - { label: "关于标题中文", name: "about_title", widget: "string", required: false }
-          - { label: "关于段落1中文", name: "about_p1", widget: "text", required: false }
-          - { label: "关于段落2中文", name: "about_p2", widget: "text", required: false }
-          - { label: "页脚简介中文", name: "footer_desc", widget: "text", required: false }
-          - { label: "地址中文", name: "address", widget: "string", required: false }
-          - { label: "工作时间中文", name: "business_hours", widget: "string", required: false }
-          - { label: "数据1说明中文", name: "stat1_label", widget: "string", required: false }
-          - { label: "数据2说明中文", name: "stat2_label", widget: "string", required: false }
-          - { label: "数据3说明中文", name: "stat3_label", widget: "string", required: false }
-          - { label: "工厂规模数值中文", name: "about_badge_num", widget: "string", required: false }
-          - { label: "工厂规模说明中文", name: "about_badge_txt", widget: "string", required: false }
+          - { label: "公司名称 (Company Name)", name: "company_name", widget: "string" }
+          - { label: "品牌副标 (Brand Sub)", name: "brand_sub", widget: "string" }
+          - { label: "页面标题 SEO Title", name: "meta_title", widget: "string" }
+          - { label: "页面描述 SEO Description", name: "meta_description", widget: "text" }
+          - { label: "Canonical 网址", name: "canonical", widget: "string" }
+          - { label: "主视觉小标题", name: "hero_eyebrow", widget: "string" }
+          - { label: "主视觉标题", name: "hero_title", widget: "string" }
+          - { label: "主视觉描述", name: "hero_desc", widget: "text" }
+          - { label: "主按钮文字", name: "hero_cta1", widget: "string" }
+          - { label: "次按钮文字", name: "hero_cta2", widget: "string" }
+          - { label: "数据1 数值 / 名称", name: "stat1_num", widget: "string" }
+          - { label: "数据1 说明", name: "stat1_label", widget: "string" }
+          - { label: "数据2 数值", name: "stat2_num", widget: "string" }
+          - { label: "数据2 说明", name: "stat2_label", widget: "string" }
+          - { label: "数据3 数值", name: "stat3_num", widget: "string" }
+          - { label: "数据3 说明", name: "stat3_label", widget: "string" }
+          - { label: "认证标签", name: "certifications", widget: "list", field: { label: "认证", name: "cert", widget: "string" } }
+          - { label: "关于小标题", name: "about_eyebrow", widget: "string" }
+          - { label: "关于标题", name: "about_title", widget: "string" }
+          - { label: "关于段落1", name: "about_p1", widget: "text" }
+          - { label: "关于段落2", name: "about_p2", widget: "text" }
+          - { label: "关于要点", name: "about_points", widget: "list", field: { label: "要点", name: "point", widget: "string" } }
+          - { label: "工厂规模数值", name: "about_badge_num", widget: "string" }
+          - { label: "工厂规模说明", name: "about_badge_txt", widget: "string" }
+          - label: "关于区图片（按上下顺序添加，留空用默认插画）"
+            name: "about_images"
+            widget: "list"
+            required: false
+            field: { label: "图片", name: "image", widget: "image" }
+          - label: "视频展示位（上下排列：企业工厂 / 产品讲解）"
+            name: "videos"
+            widget: "list"
+            required: false
+            fields:
+              - { label: "视频标题 (English)", name: "title", widget: "string" }
+              - { label: "视频标题 (中文)", name: "title_zh", widget: "string", required: false }
+              - { label: "视频说明 (English)", name: "desc", widget: "text", required: false }
+              - { label: "视频说明 (中文)", name: "desc_zh", widget: "text", required: false }
+              - { label: "封面图片（建议 16:9）", name: "poster", widget: "image", required: false }
+              - { label: "上传 MP4 视频（留空则用下方 YouTube ID）", name: "src", widget: "file", required: false }
+              - { label: "或 YouTube 视频 ID", name: "youtube_id", widget: "string", required: false, hint: "例如 aqz-KE-bpKQ；与 MP4 同时填写时优先播放 MP4" }
+          - { label: "旧版 YouTube 视频 ID（兼容，可留空）", name: "youtube_id", widget: "string", required: false }
+          - { label: "联系邮箱", name: "contact_email", widget: "string" }
+          - { label: "联系电话（展示）", name: "contact_phone", widget: "string" }
+          - { label: "联系电话（纯数字含区号）", name: "contact_phone_href", widget: "string" }
+          - { label: "WhatsApp 号码（纯数字含区号）", name: "whatsapp_number", widget: "string" }
+          - { label: "办公与工厂地址", name: "address", widget: "string" }
+          - { label: "工作时间", name: "business_hours", widget: "string" }
+          - { label: "YouTube 主页", name: "youtube_url", widget: "string", required: false }
+          - { label: "Facebook 主页", name: "facebook_url", widget: "string", required: false }
+          - { label: "Facebook Messenger 链接", name: "messenger_url", widget: "string", required: false }
+          - { label: "Instagram 主页", name: "instagram_url", widget: "string", required: false }
+          - { label: "LinkedIn 主页", name: "linkedin_url", widget: "string", required: false }
+          - { label: "页脚简介", name: "footer_desc", widget: "text" }
+          - { label: "Google Analytics 4 ID（留空不启用）", name: "ga4_id", widget: "string", required: false }
+          - label: "中文内容覆盖（可选，用于中文切换）"
+            name: "zh_overrides"
+            widget: "object"
+            collapsed: true
+            fields:
+              - { label: "公司名称中文", name: "company_name", widget: "string", required: false }
+              - { label: "主视觉标题中文", name: "hero_title", widget: "string", required: false }
+              - { label: "主视觉描述中文", name: "hero_desc", widget: "text", required: false }
+              - { label: "关于标题中文", name: "about_title", widget: "string", required: false }
+              - { label: "关于段落1中文", name: "about_p1", widget: "text", required: false }
+              - { label: "关于段落2中文", name: "about_p2", widget: "text", required: false }
+              - { label: "页脚简介中文", name: "footer_desc", widget: "text", required: false }
+              - { label: "地址中文", name: "address", widget: "string", required: false }
+              - { label: "工作时间中文", name: "business_hours", widget: "string", required: false }
+              - { label: "数据1说明中文", name: "stat1_label", widget: "string", required: false }
+              - { label: "数据2说明中文", name: "stat2_label", widget: "string", required: false }
+              - { label: "数据3说明中文", name: "stat3_label", widget: "string", required: false }
+              - { label: "工厂规模数值中文", name: "about_badge_num", widget: "string", required: false }
+              - { label: "工厂规模说明中文", name: "about_badge_txt", widget: "string", required: false }
 
   - name: "products"
     label: "产品与方案"
