@@ -183,28 +183,42 @@
     if (field && a.dataset.inquiry) field.value = a.dataset.inquiry;
   }));
 
-  /* ---------- Contact form (client validation, then FormSubmit delivers to email) ---------- */
+  /* ---------- Contact form (client validation, then Netlify Forms) ---------- */
   const form = $('#contactForm');
   const status = $('#formStatus');
-  form.addEventListener('submit', e => {
+  form.addEventListener('submit', async e => {
     const isZh = document.documentElement.lang === 'zh-CN';
     const name = $('#fName').value.trim();
     const email = $('#fEmail').value.trim();
     const msg = $('#fMessage').value.trim();
+    e.preventDefault();
     if (!name || !email || !msg) {
-      e.preventDefault();
       status.className = 'form-status err';
       status.textContent = isZh ? '请填写姓名、商务邮箱和需求描述。' : 'Please complete your name, business email and message.';
       return;
     }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      e.preventDefault();
       status.className = 'form-status err';
       status.textContent = isZh ? '请输入有效的邮箱地址。' : 'Please enter a valid email address.';
       return;
     }
     status.className = 'form-status ok';
     status.textContent = isZh ? '正在发送询盘……' : 'Sending your inquiry...';
+    try {
+      const body = new URLSearchParams(new FormData(form)).toString();
+      const res = await fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body
+      });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      form.reset();
+      status.className = 'form-status ok';
+      status.textContent = isZh ? '询盘已发送，我们会尽快回复。' : 'Inquiry sent. We will get back to you shortly.';
+    } catch (err) {
+      status.className = 'form-status err';
+      status.textContent = isZh ? '发送失败，请改用 WhatsApp 或邮件联系我们。' : 'Could not send. Please contact us via WhatsApp or email.';
+    }
   });
 
   /* ---------- Live chat panel demo ---------- */

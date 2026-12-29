@@ -358,10 +358,9 @@
             </div>
           </div>
 
-          <form class="contact-form" id="contactForm" action="https://formsubmit.co/{{contact_email}}" method="POST" novalidate>
-            <input type="hidden" name="_subject" value="New Inquiry — Xiangye Leather Website">
-            <input type="hidden" name="_template" value="table">
-            <input type="hidden" name="_captcha" value="false">
+          <form class="contact-form" id="contactForm" name="inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+            <input type="hidden" name="form-name" value="inquiry">
+            <p style="display:none"><label>Don't fill this out if you're human: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
             <div class="form-row">
               <label for="fName" data-i18n="lfName">Your Name *</label>
               <input id="fName" name="name" type="text" required autocomplete="name" placeholder="John Smith" data-i18n-placeholder="phName">
