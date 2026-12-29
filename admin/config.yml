@@ -1,14 +1,14 @@
 # =========================================================
 # 后台配置：
 # 在 Netlify 环境变量中配置 GITHUB_CLIENT_ID 与 GITHUB_CLIENT_SECRET
-# GitHub OAuth App 回调地址填：https://xiangyepiju-website.netlify.app/cms-oauth/auth/done
+# GitHub OAuth App 回调地址填：https://xiangyepiju-website.netlify.app/.netlify/functions/cms-oauth/auth/done
 # =========================================================
 backend:
   name: github
   repo: leviylau-ctrl/xiangyepiju-website
   branch: main
   auth_type: oauth
-  base_url: "https://xiangyepiju-website.netlify.app/cms-oauth"
+  base_url: "https://xiangyepiju-website.netlify.app/.netlify/functions/cms-oauth"
   auth_endpoint: "auth"
   site_id: "663b85a6-6a37-426e-bd18-b72aa859323a"
 

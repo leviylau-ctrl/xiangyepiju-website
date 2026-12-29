@@ -1,12 +1,12 @@
 // OAuth proxy for Decap CMS (GitHub OAuth App)
-// Routes (rewritten by netlify.toml from /cms-oauth/*):
-//   GET  /cms-oauth/auth         -> start GitHub OAuth
-//   GET  /cms-oauth/auth/done    -> exchange code, postMessage token back to Decap CMS
-//   POST /cms-oauth/auth/refresh -> not needed for classic GitHub OAuth App tokens
+// Routes (called directly at /.netlify/functions/cms-oauth):
+//   GET  /.netlify/functions/cms-oauth/auth         -> start GitHub OAuth
+//   GET  /.netlify/functions/cms-oauth/auth/done    -> exchange code, postMessage token back to Decap CMS
+//   POST /.netlify/functions/cms-oauth/auth/refresh -> not needed for classic GitHub OAuth App tokens
 const crypto = require('crypto');
 
 const SITE_ORIGIN = 'https://xiangyepiju-website.netlify.app';
-const CALLBACK_URL = `${SITE_ORIGIN}/cms-oauth/auth/done`;
+const CALLBACK_URL = `${SITE_ORIGIN}/.netlify/functions/cms-oauth/auth/done`;
 const COOKIE_NAME = 'cms_oauth_state';
 
 function getCookie(headers, name) {
@@ -67,7 +67,7 @@ exports.handler = async (event) => {
     const code = url.searchParams.get('code');
     const state = url.searchParams.get('state');
     const expected = getCookie(event.headers, COOKIE_NAME);
-    const clearCookie = `${COOKIE_NAME}=; Path=/cms-oauth; Max-Age=0; HttpOnly; SameSite=None; Secure`;
+    const clearCookie = `${COOKIE_NAME}=; Path=/; Max-Age=0; HttpOnly; SameSite=None; Secure`;
 
     if (!code || !state || !expected || state !== expected) {
       return htmlResponse(errorPage('登录校验失败', 'OAuth state 不匹配，请返回后台重新点击登录。').body, {
@@ -151,7 +151,7 @@ exports.handler = async (event) => {
       statusCode: 302,
       headers: {
         Location: authorize.toString(),
-        'Set-Cookie': `${COOKIE_NAME}=${state}; Path=/cms-oauth; Max-Age=600; HttpOnly; SameSite=None; Secure`,
+        'Set-Cookie': `${COOKIE_NAME}=${state}; Path=/; Max-Age=600; HttpOnly; SameSite=None; Secure`,
         'Cache-Control': 'no-store',
       },
       body: '',

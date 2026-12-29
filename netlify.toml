@@ -11,8 +11,3 @@
   for = "/admin/*"
   [headers.values]
     Cache-Control = "no-cache"
-
-[[redirects]]
-  from = "/cms-oauth/*"
-  to = "/.netlify/functions/cms-oauth/:splat"
-  status = 200
