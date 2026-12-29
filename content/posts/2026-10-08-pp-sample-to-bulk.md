@@ -7,7 +7,7 @@ tag_zh: "生产交付"
 summary: "What happens during pattern making, PP approval, material sourcing, stitching, edge finishing and final inspection."
 summary_zh: "版房开发、PP 批核、备料、车缝、油边与尾检各环节的关键节点与时间规划。"
 thumb: "thumb-2"
-image: "assets/img/post-production.webp"
+image: "/assets/img/post-production.webp"
 ---
 
 A reliable leather goods schedule starts with a complete tech pack: dimensions, material swatches, hardware, stitching and packaging requirements. Our pattern room develops the first prototype, then refines it into a pre-production (PP) sample for your written approval.

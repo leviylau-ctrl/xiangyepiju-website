@@ -5,7 +5,7 @@
   "description": "Rhinestone hot-fix, appliqué embroidery, silicone print and 3D embroidery, backed by 100% incoming inspection, mid/final QC and SMETA & Higg FEM audits.",
   "description_zh": "烫石、贴布绣、硅胶印与 3D 绣花等特殊工艺；来料 100% 质检、中查尾查，通过 SMETA 与 Higg FEM 验厂。",
   "icon": "shield",
-  "image": "assets/img/inspection.webp",
+  "image": "/assets/img/inspection.webp",
   "inquiry_topic": "Craftsmanship & Quality Control",
   "sort_order": 20
 }

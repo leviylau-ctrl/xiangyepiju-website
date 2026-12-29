@@ -29,8 +29,8 @@
   "about_badge_num": "10,000+ m²",
   "about_badge_txt": "Two Manufacturing Bases",
   "about_images": [
-    "assets/img/about-tail-area.webp",
-    "assets/img/about-sample-room.webp"
+    "/assets/img/about-tail-area.webp",
+    "/assets/img/about-sample-room.webp"
   ],
   "video_label": "Inside our workshop & sampling room",
   "youtube_id": "",
@@ -40,8 +40,8 @@
       "title_zh": "走进祥业工厂 · 60 秒",
       "desc": "7 production lines, an in-house pattern room and full in-line & final inspection in Dongguan.",
       "desc_zh": "7 条现代化生产线、独立版房打样与来料到成品全流程质检。",
-      "poster": "assets/img/video-factory.webp",
-      "src": "assets/video/xiangye-factory-60s.mp4",
+      "poster": "/assets/img/video-factory.webp",
+      "src": "/assets/video/xiangye-factory-60s.mp4",
       "youtube_id": ""
     },
     {
@@ -49,8 +49,8 @@
       "title_zh": "产品讲解与工艺展示",
       "desc": "Materials, stitching, embroidery, printing and custom sample development.",
       "desc_zh": "头层牛皮与 PU/PVC 材质、车缝、刺绣印花工艺与版房打样讲解。",
-      "poster": "assets/img/video-product.webp",
-      "src": "assets/video/xiangye-product-showcase.mp4",
+      "poster": "/assets/img/video-product.webp",
+      "src": "/assets/video/xiangye-product-showcase.mp4",
       "youtube_id": ""
     }
   ],

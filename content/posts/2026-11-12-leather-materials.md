@@ -7,7 +7,7 @@ tag_zh: "材料工艺"
 summary: "How full-grain cowhide, imported PU, PVC, canvas, denim and waterproof nylon affect cost, durability and EU compliance."
 summary_zh: "头层牛皮、进口 PU、PVC、帆布、牛仔布与防水尼龙在成本、耐用性及欧盟环保要求上的取舍。"
 thumb: "thumb-1"
-image: "assets/img/post-materials.webp"
+image: "/assets/img/post-materials.webp"
 ---
 
 Material choice defines both the retail positioning and the compliance path of a leather goods collection. Top-grain cowhide delivers the premium hand feel and aging characteristics expected in luxury handbags and wallets, while imported PU and PVC offer consistent color, lower weight and tighter cost control for fashion seasonal lines.
