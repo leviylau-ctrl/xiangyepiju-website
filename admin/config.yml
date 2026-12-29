@@ -1,9 +1,7 @@
 # =========================================================
-# 上线前必须修改的三处：
-# 1. backend.repo 改成你的 GitHub 仓库（格式：用户名/仓库名）
-# 2. site_url / display_url 改成你的正式域名
-# 3. 在 Netlify 环境变量中配置 GITHUB_CLIENT_ID 与 GITHUB_CLIENT_SECRET
-#    GitHub OAuth App 回调地址填：https://api.netlify.com/auth/done
+# 后台配置：
+# 在 Netlify 环境变量中配置 GITHUB_CLIENT_ID 与 GITHUB_CLIENT_SECRET
+# GitHub OAuth App 回调地址填：https://api.netlify.com/auth/done
 # =========================================================
 backend:
   name: github
@@ -13,8 +11,8 @@ backend:
 
 media_folder: "assets/uploads"
 public_folder: "/assets/uploads"
-site_url: "https://www.xiangyepiju.com"
-display_url: "https://www.xiangyepiju.com"
+site_url: "https://xiangyeleather.com"
+display_url: "https://xiangyeleather.com"
 
 collections:
   - name: "site"
